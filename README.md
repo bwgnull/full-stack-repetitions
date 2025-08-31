@@ -38,6 +38,10 @@ The purpose of this exercise is to get repetitions creating each of the componen
 
 ---
 
+docker build -t [image_name] [filepath]
+
+docker run --rm --name [database name] -e POSTGRES_PASSWORD=docker -d -p 5432:5432 [image]
+
 The quickest win you can get in this process is spinning up POSTGRES in docker. You should already have done this multiple times in class. The first step in getting your database up and running is that long command provided to you in the **Connecting to PostgreSQL** lesson. Once you run that command successfully, follow the next steps in that same lesson to connect to your POSTGRES container. **Hint: there are two commands you have to run and then you should see your command line displaying something like `postgres=#`.** The last thing you need to do to get your database running is to create the database you are going to be using. In this case you need to create a database called `movies`. Why movies? Because you are going to create a database that holds your top 3 favorite movies. You will be creating the migration and seed files once you get to the `API`. Remember the database, is only a part of your Back-End, your `API` being another component of it.
 <br>
 <br>
@@ -103,7 +107,7 @@ If you do not remember the steps required to leverage node package manager in or
 <br>
 <br>
 
-### Clean Slate
+### Clean Slate 
 In your App.jsx, you are going to want to utilize **useState** (to hold the data you fetch from the `API` you created), **useEffect** (to fetch the aforementioned `API`). Make sure you import each of those, then create a **useEffect** that fetches the data only one time, and subsequently sets your state with that data. You do not need to alter the data coming in at all, you can just save the received data straight into your state.
 
 The final step required for you to have successfully created a rapid full stack application is to add a return that displays all of the data you fetched and saved in your state. Remember it does not have to be pretty, you just want to make sure it is there.
